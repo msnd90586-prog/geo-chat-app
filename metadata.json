@@ -1,0 +1,8 @@
+{
+  "name": "GeoChat AI",
+  "description": "An interactive map-based chatbot powered by Gemini 2.5 Flash, featuring real-time Google Maps and Search grounding.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
